@@ -1,5 +1,5 @@
 ﻿# RobloxGameScripts
 
-Examples or work For our game
+Examples and work on our game
  
 # RobloxGameScripts
